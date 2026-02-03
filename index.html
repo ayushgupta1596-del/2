@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Will You Be My Valentine?</title>
+  <style>
+    body {
+      background-color: #ffe6eb;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: 'Comic Sans MS', cursive, bold;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    img {
+      width: 200px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border-radius: 30px;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+
+    #no {
+      background-color: #ccc;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <<svg width="220" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+  <!-- Body -->
+  <rect x="40" y="40" width="120" height="160" rx="40" fill="#FFD93D"/>
+
+  <!-- Eye -->
+  <circle cx="100" cy="90" r="28" fill="#ddd"/>
+  <circle cx="100" cy="90" r="18" fill="white"/>
+  <circle cx="100" cy="95" r="8" fill="#333"/>
+
+  <!-- Smile -->
+  <path d="M80 130 Q100 150 120 130" stroke="#333" stroke-width="4" fill="none"/>
+
+  <!-- Arms -->
+  <line x1="40" y1="120" x2="10" y2="90" stroke="#333" stroke-width="6"/>
+
+  <!-- Rose -->
+  <circle cx="10" cy="85" r="8" fill="#ff4d6d"/>
+  <line x1="10" y1="90" x2="10" y2="120" stroke="green" stroke-width="3"/>
+
+  <!-- Overalls -->
+  <rect x="40" y="140" width="120" height="60" fill="#2f6ee5"/>
+</svg>
+ FOR YOU MY <3 
+    <h1>Will you be my Valentine? <3</h1>
+    <button id="yes" onclick="yesClicked()">Yes</button>
+    <button id="no" onmouseover="moveNo()">No :*( </button>
+  </div>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="text-align:center;">
+          <h1 style="color:#ff4d6d;">LESSGOOOOOOO!!! <3 <3 </h1>
+          <p>You just made my day VIJIII T_T</p>
+        </div>
+      `;
+    }
+
+    function moveNo() {
+      const btn = document.getElementById("no");
+      btn.style.left = Math.random() * window.innerWidth + "px";
+      btn.style.top = Math.random() * window.innerHeight + "px";
+    }
+  </script>
+
+</body>
+</html>
